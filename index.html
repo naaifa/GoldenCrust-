@@ -1,0 +1,166 @@
+
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>GoldenCrust Bakery</title>
+  <meta name="description" content="GoldenCrust — roti & pastry segar setiap hari. Jl. Rancajaya 67, Bogor.">
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a href="#" class="brand">
+        <img src="assets/img/logo.svg" alt="GoldenCrust" width="36" height="36">
+        <span>GoldenCrust</span>
+      </a>
+      <nav class="links">
+        <a href="#best">Terlaris</a>
+        <a href="#menu">Menu</a>
+        <a href="#testimoni">Testimoni</a>
+        <a href="#kritik-saran">Kritik & Saran</a>
+      </nav>
+      <button class="cart-btn" id="openCart" aria-label="Buka keranjang">
+        <img src="assets/img/cart.svg" alt="" width="20" height="20">
+        <span id="cartCount" class="badge">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO + SLIDER TERLARIS (max 5) -->
+    <section class="hero" id="best">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>Roti hangat, hati senang.</h1>
+          <p>Temukan roti & pastry favorit yang <strong>baru keluar oven</strong> setiap hari.</p>
+          <div class="cta">
+            <a class="btn" href="#menu">Lihat Menu</a>
+            <a class="btn ghost" href="#kritik-saran">Kritik & Saran</a>
+          </div>
+          <p class="address"><img src="assets/img/pin.svg" alt="" width="16" height="16">Jl. Rancajaya 67, Bogor</p>
+        </div>
+
+        <div class="slider" aria-label="Produk Terlaris">
+          <div class="slides" id="slides"></div>
+          <div class="slider-controls">
+            <button id="prevSlide" aria-label="Sebelumnya">‹</button>
+            <button id="nextSlide" aria-label="Berikutnya">›</button>
+          </div>
+          <div class="dots" id="dots" role="tablist" aria-label="Navigasi slide"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MENU GRID -->
+    <section class="menu" id="menu">
+      <div class="container">
+        <div class="section-head">
+          <h2>Menu</h2>
+          <p class="muted">Pilih favoritmu, klik <em>Tambah</em> untuk masuk keranjang.</p>
+        </div>
+        <div id="productGrid" class="grid products"></div>
+      </div>
+    </section>
+
+    <!-- TESTIMONI -->
+    <section class="testimoni" id="testimoni">
+      <div class="container">
+        <div class="section-head">
+          <h2>Testimoni Pelanggan</h2>
+          <p class="muted">Suara dari pelanggan setia GoldenCrust.</p>
+        </div>
+
+        <div id="testiList" class="testi-list"></div>
+
+        <form id="testiForm" class="card form">
+          <h3>Tulis Testimoni</h3>
+          <div class="form-grid">
+            <label>Nama
+              <input type="text" name="nama" placeholder="Nama Anda" required>
+            </label>
+            <label>Rating
+              <select name="rating" required>
+                <option value="5">★★★★★ (5)</option>
+                <option value="4">★★★★☆ (4)</option>
+                <option value="3">★★★☆☆ (3)</option>
+                <option value="2">★★☆☆☆ (2)</option>
+                <option value="1">★☆☆☆☆ (1)</option>
+              </select>
+            </label>
+          </div>
+          <label>Pesan
+            <textarea name="pesan" rows="3" placeholder="Ceritakan pengalaman Anda..." required></textarea>
+          </label>
+          <button class="btn" type="submit">Kirim Testimoni</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- KRITIK & SARAN -->
+    <section class="kritik" id="kritik-saran">
+      <div class="container">
+        <div class="section-head">
+          <h2>Kritik & Saran</h2>
+          <p class="muted">Masukan Anda berarti untuk kami.</p>
+        </div>
+        <form id="feedbackForm" class="card form">
+          <div class="form-grid">
+            <label>Nama
+              <input type="text" name="nama" placeholder="Nama Anda" required>
+            </label>
+            <label>Email
+              <input type="email" name="email" placeholder="email@contoh.com" required>
+            </label>
+          </div>
+          <label>Pesan
+            <textarea name="pesan" rows="4" placeholder="Tulis kritik/saran..." required></textarea>
+          </label>
+          <button class="btn" type="submit">Kirim</button>
+          <p id="feedbackInfo" class="muted" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="brand brand-footer" href="#"><img src="assets/img/logo.svg" width="28" height="28" alt=""><span>GoldenCrust</span></a>
+        <p class="muted">Jl. Rancajaya 67, Bogor<br>Buka 07.00–21.00 WIB</p>
+      </div>
+      <div class="footer-links">
+        <a href="#best">Terlaris</a>
+        <a href="#menu">Menu</a>
+        <a href="#testimoni">Testimoni</a>
+        <a href="#kritik-saran">Kritik & Saran</a>
+      </div>
+      <div class="footer-cta">
+        <button class="btn" id="checkoutMain">Checkout</button>
+        <p class="muted tiny">Keranjang: <span id="footerCartCount">0</span> item</p>
+      </div>
+    </div>
+    <p class="container tiny muted">© <span id="year"></span> GoldenCrust</p>
+  </footer>
+
+  <!-- CART DRAWER -->
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true" aria-labelledby="cartTitle">
+    <div class="cart-header">
+      <h3 id="cartTitle">Keranjang</h3>
+      <button id="closeCart" aria-label="Tutup">&times;</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-footer">
+      <div class="cart-total"><span>Total</span><strong id="cartTotal">Rp 0</strong></div>
+      <button class="btn wide" id="checkoutBtn">Checkout</button>
+    </div>
+  </aside>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

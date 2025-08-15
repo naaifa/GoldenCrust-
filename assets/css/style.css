@@ -1,0 +1,114 @@
+
+:root{
+  --bg:#f6f7f8;            /* abu muda */
+  --brand:#d7bfa6;         /* coklat muda */
+  --brand-ink:#5c4636;     /* teks coklat */
+  --ink:#2b2b2b;           /* teks utama */
+  --muted:#7d7d7d;
+  --white:#ffffff;
+  --card:#ffffff;
+  --ring: 0 0 0 3px rgba(215,191,166,.35);
+}
+
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  font-family:'Poppins',system-ui,Segoe UI,Roboto,Helvetica,Arial;
+  background:var(--bg); color:var(--ink); line-height:1.6;
+}
+
+.container{width:min(1080px,92%); margin-inline:auto}
+
+.site-header{
+  position:sticky; top:0; z-index:20;
+  backdrop-filter: blur(8px);
+  background: color-mix(in oklab, var(--bg) 70%, #fff0);
+  border-bottom:1px solid #00000012;
+}
+.nav{display:flex; align-items:center; justify-content:space-between; gap:1rem; padding:12px 0}
+.brand{display:flex; align-items:center; gap:.6rem; text-decoration:none; color:var(--ink); font-weight:800}
+.brand span{letter-spacing:.3px}
+.links a{margin:0 .6rem; text-decoration:none; color:var(--ink); opacity:.8}
+.links a:hover{opacity:1}
+.cart-btn{
+  display:inline-flex; align-items:center; gap:.4rem; position:relative;
+  border:1px solid #0000001a; background:var(--white); padding:.55rem .7rem; border-radius:999px; cursor:pointer;
+}
+.badge{position:absolute; right:-8px; top:-8px; font-size:.7rem; background:var(--brand-ink); color:#fff; padding:.1rem .4rem; border-radius:999px}
+
+.hero{background:linear-gradient(180deg, var(--bg), #fff); padding:48px 0}
+.hero-grid{display:grid; grid-template-columns: 1.05fr .95fr; gap:28px; align-items:center}
+.hero-copy h1{font-size:clamp(2rem,1.2rem+2vw,3rem); line-height:1.1; margin:.2rem 0 .6rem; color:var(--brand-ink)}
+.hero-copy p{margin:.2rem 0 .8rem}
+.cta{display:flex; gap:.8rem; margin:1rem 0 1.2rem}
+.btn{background:var(--brand-ink); color:#fff; border:none; padding:.8rem 1.1rem; border-radius:14px; cursor:pointer; font-weight:700; box-shadow:0 10px 26px rgba(92,70,54,.18)}
+.btn.ghost{background:var(--white); color:var(--brand-ink); border:1px solid #0000001a}
+.btn.small{padding:.45rem .7rem; border-radius:10px; font-size:.9rem}
+.btn.wide{width:100%}
+.address{display:flex; align-items:center; gap:.4rem; color:var(--muted)}
+
+.slider{position:relative; overflow:hidden; border-radius:20px; background:var(--white); box-shadow:0 10px 28px #00000012}
+.slides{display:flex; transition: transform .5s ease}
+.slide{min-width:100%; display:grid; grid-template-columns:1fr 1fr; gap:10px; align-items:center; padding:14px}
+.slide img{width:100%; height:auto}
+.slide-info{padding:8px 12px}
+.price-actions{display:flex; align-items:center; gap:12px; margin-top:.5rem}
+.price{font-weight:800}
+.slider-controls{position:absolute; inset:auto 10px 12px auto; display:flex; gap:8px}
+.slider-controls button{width:38px; height:38px; border-radius:10px; border:1px solid #00000018; background:var(--white); cursor:pointer}
+.dots{position:absolute; left:0; right:0; bottom:10px; display:flex; justify-content:center; gap:6px}
+.dots button{width:9px; height:9px; border-radius:99px; border:none; background:#00000024; cursor:pointer}
+.dots button.active{width:22px; background:var(--brand-ink)}
+
+.section-head{display:flex; align-items:end; justify-content:space-between; gap:1rem; margin:8px 0 14px}
+.section-head h2{margin:0; font-size:1.6rem; color:var(--brand-ink)}
+.section-head p{margin:0}
+
+.menu{padding:42px 0}
+.grid.products{display:grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap:16px}
+.card{background:var(--card); border:1px solid #00000012; border-radius:18px; padding:14px; box-shadow:0 8px 22px #0000000e}
+.product-card img{width:100%; height:160px; object-fit:contain; display:block}
+.product-card h4{margin:.4rem 0 .2rem}
+.product-card .muted{margin:0 0 .5rem}
+.product-card .row{display:flex; align-items:center; justify-content:space-between; gap:.6rem}
+
+.testimoni{padding:42px 0; background:linear-gradient(180deg, #fff, #fff7f0)}
+.testi-list{display:grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap:14px; margin-bottom:16px}
+.testi{padding:14px; border:1px solid #00000012; border-radius:14px; background:var(--white)}
+.stars{color:#f2b400}
+.form{margin-top:8px}
+.form-grid{display:grid; grid-template-columns: repeat(2,1fr); gap:10px}
+label{display:grid; gap:6px; font-size:.95rem}
+input,select,textarea{padding:.7rem .8rem; border-radius:10px; border:1px solid #00000018; background:#fff; font:inherit; outline:none}
+input:focus,select:focus,textarea:focus{box-shadow:var(--ring)}
+textarea{resize:vertical}
+
+.kritik{padding:42px 0}
+
+.site-footer{padding:24px 0; background:#fff; border-top:1px solid #00000012}
+.footer-grid{display:grid; grid-template-columns: 1.2fr .8fr .8fr; gap:12px; align-items:start}
+.brand-footer{display:flex; align-items:center; gap:.6rem; text-decoration:none; color:var(--ink); font-weight:800}
+.footer-links{display:grid; gap:6px}
+.footer-links a{text-decoration:none; color:var(--ink); opacity:.8}
+.footer-links a:hover{opacity:1}
+.tiny{font-size:.85rem}
+
+.cart-drawer{
+  position:fixed; right:0; top:0; bottom:0; width:min(420px, 92%); background:#fff; transform: translateX(100%);
+  transition: transform .35s ease; box-shadow: -12px 0 40px #00000024; z-index:30; display:grid; grid-template-rows:auto 1fr auto;
+}
+.cart-drawer.open{transform:translateX(0)}
+.cart-header{display:flex; align-items:center; justify-content:space-between; padding:14px 16px; border-bottom:1px solid #00000012}
+.cart-items{padding:10px 12px; overflow:auto; display:grid; gap:10px}
+.cart-item{display:grid; grid-template-columns:56px 1fr auto; gap:10px; align-items:center; border:1px solid #00000012; padding:8px; border-radius:12px}
+.qty{display:inline-flex; border:1px solid #00000018; border-radius:10px; overflow:hidden}
+.qty button{width:28px; height:28px; border:none; background:#fff; cursor:pointer}
+.cart-footer{border-top:1px solid #00000012; padding:12px 14px; display:grid; gap:10px}
+.cart-total{display:flex; align-items:center; justify-content:space-between}
+
+@media (max-width: 900px){
+  .hero-grid{grid-template-columns:1fr}
+  .slide{grid-template-columns:1fr}
+  .form-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns: 1fr}
+}
